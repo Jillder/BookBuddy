@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "AppBiblioteca",
+    "slug": "AppBiblioteca",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "plugins": [],
+    "android": {
+      "permissions": ["CAMERA", "READ_EXTERNAL_STORAGE", "WRITE_EXTERNAL_STORAGE"]
+    },
+    "ios": {
+      "infoPlist": {
+        "NSCameraUsageDescription": "La aplicación necesita acceder a la cámara para tomar fotos de las portadas de los libros.",
+        "NSPhotoLibraryUsageDescription": "La aplicación necesita acceder a la galería para seleccionar imágenes de portada."
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
